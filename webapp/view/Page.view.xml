@@ -1,0 +1,23 @@
+<mvc:View controllerName="com.akshay.zfileuploader.controller.Page"
+    xmlns:mvc="sap.ui.core.mvc"
+    xmlns:u="sap.ui.unified"
+    xmlns:l="sap.ui.layout"
+    xmlns="sap.m"
+    class="viewPadding">
+    <Page id="page" title="{i18n>title}">
+    <l:VerticalLayout id="_IDGenVerticalLayout" >
+    <u:FileUploader
+    id="fileUploader"
+			name="myFileUpload"
+			uploadUrl="upload/"
+			tooltip="Upload your file to the local server"
+			uploadComplete="handleUploadComplete"
+            multiple="true"
+            sameFilenameAllowed="true"
+     ></u:FileUploader>
+    </l:VerticalLayout>
+    	<Button id="_IDGenButton"
+			text="Upload File"
+			press="handleUploadPress"/>
+    </Page>
+</mvc:View>
